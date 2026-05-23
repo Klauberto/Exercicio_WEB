@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Layout Flexbox</title>
+    <style>
+        #container-flex {
+            display: flex;
+            flex-direction: row;       
+            align-items: center;       
+            justify-content: space-between; 
+            
+            background-color: #f0f0f0;
+            padding: 20px;
+            height: 150px;
+        }
+
+        .item {
+            flex-shrink: 1;            
+            
+            background-color: #003366;
+            color: white;
+            padding: 20px;
+            border-radius: 5px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="container-flex">
+        <div class="item">Item 1</div>
+        <div class="item">Item 2 longo</div>
+        <div class="item">Item 3</div>
+    </div>
+
+</body>
+</html>

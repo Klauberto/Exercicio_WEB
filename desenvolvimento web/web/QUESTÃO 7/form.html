@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulário</title>
+</head>
+<body>
+
+    <form action="#" method="POST">
+        <!-- 1. Nome, e-mail, senha -->
+        <p>
+            <label>Nome: <input type="text" name="nome" required></label>
+        </p>
+        <p>
+            <label>E-mail: <input type="email" name="email" required></label>
+        </p>
+        <p>
+            <label>Senha: <input type="password" name="senha" required></label>
+        </p>
+
+        <!-- 2. Data -->
+        <p>
+            <label>Data: <input type="date" name="data"></label>
+        </p>
+
+        <!-- 3. Select com 3 opções -->
+        <p>
+            <label>Opções:
+                <select name="opcao">
+                    <option value="1">Opção 1</option>
+                    <option value="2">Opção 2</option>
+                    <option value="3">Opção 3</option>
+                </select>
+            </label>
+        </p>
+
+        <!-- 4. Radio e checkbox -->
+        <p>
+            Gênero:
+            <label><input type="radio" name="genero" value="m"> M</label>
+            <label><input type="radio" name="genero" value="f"> F</label>
+        </p>
+        <p>
+            <label><input type="checkbox" name="termos" value="aceito"> Aceito os termos</label>
+        </p>
+
+        <!-- 5. Botão de envio -->
+        <p>
+            <button type="submit">Enviar</button>
+        </p>
+    </form>
+
+</body>
+</html>

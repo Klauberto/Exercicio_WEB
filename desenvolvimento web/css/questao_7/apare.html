@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Tabela Estilizada</title>
+    <style>
+        
+        #tabela-dados {
+            width: 100%;
+            border-collapse: collapse;
+            border: 2px solid #333333;
+            font-family: Arial, sans-serif;
+        }
+        
+        #tabela-dados th, #tabela-dados td {
+            border: 1px solid #cccccc;
+            padding: 10px;
+            text-align: left;
+        }
+
+        
+        #tabela-dados th {
+            background-color: #003366;
+            color: #ffffff;
+        }
+
+        
+        #tabela-dados tbody tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+
+    <table id="tabela-dados">
+        <thead>
+            <tr>
+                <th>Produto</th>
+                <th>Quantidade</th>
+                <th>Valor</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Caderno</td>
+                <td>2</td>
+                <td>R$ 15,00</td>
+            </tr>
+            <tr>
+                <td>Caneta</td>
+                <td>5</td>
+                <td>R$ 2,50</td>
+            </tr>
+            <tr>
+                <td>Lápis</td>
+                <td>3</td>
+                <td>R$ 1,50</td>
+            </tr>
+            <tr>
+                <td>Borracha</td>
+                <td>2</td>
+                <td>R$ 2,00</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
